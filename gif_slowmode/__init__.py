@@ -1,0 +1,1 @@
+"""GIF Slowmode bot package."""

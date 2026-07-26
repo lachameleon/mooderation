@@ -1,0 +1,32 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Node and Vite
+node_modules/
+dashboard_dist/
+dist/
+.vite/
+
+# Bot runtime state
+data/
+*.log
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
